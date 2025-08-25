@@ -1,0 +1,37 @@
+.login-container {
+  width: 100%;
+  display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:10px;
+  background-color: lightblue;
+  height: 100vh;
+  background-image: url(https://t4.ftcdn.net/jpg/06/91/05/19/360_F_691051962_GFhQPOAXABmf7l706q89b2PFh6FnB1kI.jpg);
+
+}
+.login-container h1 {
+    font-size: 40px;
+    color:blue
+}
+.login-container p{
+    color:black
+}
+
+.login-wrapper {
+   display: flex;
+    flex-direction: column;
+    width: 20%;
+    background: #000;
+    padding: 20px;
+    gap:30px;
+    border-radius: 20px;
+}
+.login-wrapper > input{
+  border-radius: 10px;
+     border: none;
+     width:100%;
+     height:40px;
+     padding:10px;
+     outline: none;
+}
